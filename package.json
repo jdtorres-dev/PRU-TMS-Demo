@@ -1,0 +1,23 @@
+{
+  "name": "pru-tms-rdms-gen-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript demo suite: 10 curated RDMS-GEN (General Information business rules) test cases from PRU TMS v4, selected and BRD-verified for a technical demo",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:chromium": "playwright test --project=chromium",
+    "test:list": "playwright test --list",
+    "typecheck": "tsc --noEmit",
+    "codegen": "playwright codegen"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.5.4"
+  }
+}
